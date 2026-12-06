@@ -4,7 +4,7 @@
 - **Roll Number:** R25EI057  
 - **Program:** 3rd Semester B.Tech (Computer Science & Engineering)  
 - **Activity:** Activity 8 — HackerRank Algorithmic Problem-Solving & Portfolio Integration  
-- **HackerRank Profile:** [Update with your HackerRank Profile URL](https://www.hackerrank.com/profile/YOUR_USERNAME)
+- **HackerRank Profile:** [https://www.hackerrank.com/profile/vishnupriyagpai1](https://www.hackerrank.com/profile/vishnupriyagpai1)
 
 ---
 
