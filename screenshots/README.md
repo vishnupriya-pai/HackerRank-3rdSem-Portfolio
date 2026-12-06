@@ -1,9 +1,4 @@
-# Screenshots Directory
+# Screenshots
 
-Add screenshots captured from your HackerRank profile here:
-- `hackerrank-badge.png` — 3-Star Badge in Problem Solving or C++
-- `01-diagonal-difference.png` — Accepted submission screenshot
-- `02-dynamic-array.png` — Accepted submission screenshot
-- `03-time-conversion.png` — Accepted submission screenshot
-- `04-compare-the-triplets.png` — Accepted submission screenshot
-- `05-sparse-arrays.png` — Accepted submission screenshot
+- `hackerrank-3star-badge.png` — Verified 3-Star Silver Badge in Problem Solving on `@vishnupriyagpai1` (200 points)
+- `accepted-submissions.png` — HackerRank Submissions log showing `Accepted` status for all 5 mandatory problems

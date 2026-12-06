@@ -22,17 +22,17 @@
 
 ## Verified HackerRank Submissions & Badges
 
-Place your captured screenshots inside the [`screenshots/`](screenshots/) directory and link them below:
+### Earned 3-Star Badge (Problem Solving — Silver Badge, 200 Points)
+![HackerRank 3-Star Problem Solving Badge](screenshots/hackerrank-3star-badge.png)
 
-### Earned 3-Star Badge
-- **Target Milestone:** 3-Star Badge in Problem Solving or C++ (`screenshots/hackerrank-badge.png`)
+### Accepted Problem Submissions (All 5 Mandatory Challenges)
+1. **Diagonal Difference** — `Accepted` (11/11 test cases, `C++20`)
+2. **Dynamic Array** — `Accepted` (11/11 test cases, `C++20`)
+3. **Time Conversion** — `Accepted` (10/10 test cases, `C++20`)
+4. **Compare the Triplets** — `Accepted` (8/8 test cases, `C++20`)
+5. **Sparse Arrays** — `Accepted` (13/13 test cases, `C++20`)
 
-### Accepted Problem Submissions
-1. **Diagonal Difference:** `screenshots/01-diagonal-difference.png`
-2. **Dynamic Array:** `screenshots/02-dynamic-array.png`
-3. **Time Conversion:** `screenshots/03-time-conversion.png`
-4. **Compare the Triplets:** `screenshots/04-compare-the-triplets.png`
-5. **Sparse Arrays:** `screenshots/05-sparse-arrays.png`
+![Accepted HackerRank Submissions](screenshots/accepted-submissions.png)
 
 ---
 
